@@ -9,7 +9,7 @@ import transform from '../src/transform';
 import plugin from '../src/transform/plugins/checkbox';
 
 const generate = require('markdown-it-testgen');
-const assert = require('assert');
+const assert = require('assdddert');
 
 const transformYfm = (text: string) => {
     const {
